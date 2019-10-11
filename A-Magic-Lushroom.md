@@ -1,1 +1,3 @@
 Welcome to the LushRooms wiki!
+
+There will be more sections...
