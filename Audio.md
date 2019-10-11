@@ -1,3 +1,0 @@
-- HDMI
-- Jack
-- Various output modes

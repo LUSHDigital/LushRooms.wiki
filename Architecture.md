@@ -1,1 +1,3 @@
-__insert diagram__
+# System Architecture
+
+__insert image__
