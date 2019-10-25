@@ -13,16 +13,30 @@
 
 ## Dev set up
 
+### Box
+
 - SD card 
 - USB stick 
 - First run 
 - [Example dev flow](https://github.com/LUSHDigital/LushRooms/wiki/sshfs-dev)
 
+### Cloud
+
+- GCP
+- Service accounts
+- GDrive
+- rclone
+- Portainer
+
 ## Production set up
+
+### Box
 
 - SD card 
 - USB stick 
 - First run 
+
+### Cloud
 
 ## Software Docs
 - tbc

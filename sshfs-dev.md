@@ -1,5 +1,7 @@
 # Using sshfs to edit code sitting on a Lushroom Pi
 
+## sshfs
+
 Developing software that runs on a Raspberry Pi can be challenging. You need the code to run on an ARM architecture and it needs to access the HDMI/TCP/whatever ports on the 'Pi itself but, ideally, you don't want to _edit_ the code on the Pi, especially if you've turned off the desktop GUI system and the 'Pi is headless. Unfortunately, this is the case on a Lushroom Pi.  
 
 Thankfully, there are a few tools that help us to smooth down our development workflow so that we can edit code running on the Pi in our favourite code editors of choice.
@@ -29,3 +31,15 @@ sudo sshfs -o allow_other,defer_permissions,IdentityFile=$PATH_TO_SSH_KEYlush@$L
 ```
 
 This will mount the `lrpi_player` directory on the 'Pi to a directory called `./mnt` on your development machine. You can now edit, save and push the code on the Pi's filesystem using the tools you're used it. Yet another reason to put off learning Vi.
+
+## sshfs: a warning
+
+*NOTA MOLTO, MOLTO BENE*: `sshfs` does mounting magic over the network. If your network connection is interrupted while the network mount is active, odd things may happen, especially if you're in the middle of, for example, pushing code to a remote repository.
+
+It's good practice to unmount the sshfs directory when you're done like:
+
+```
+sudo umount ./mnt
+```
+
+(yes, I did mean to type `umount`, NOT unmount)
