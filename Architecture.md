@@ -1,3 +1,3 @@
 # System Architecture
 
-__insert image__
+![LushRooms System Architecture](images/lushroom_system_architecture.svg)
