@@ -1,6 +1,6 @@
 ## Overview
 
-[A Magic Lushroom](https://github.com/LUSHDigital/LushRooms/wiki/A-Magic-Lushroom)
+[A Magic Lushroom](https://github.com/LUSHDigital/LushRooms/wiki/A-Magic-Lushroom)  
 [Architecture](https://github.com/LUSHDigital/LushRooms/wiki/Architecture)
 
 ## Philosophy
@@ -9,14 +9,14 @@
 
 ## Dev set up
 
-- SD card
-- USB stick
-- First run
-- Example dev flow
+- SD card . 
+- USB stick . 
+- First run . 
+- Example dev flow . 
 
 ## Production set up
 
-- SD card
-- USB stick
-- First run
+- SD card . 
+- USB stick . 
+- First run . 
 
