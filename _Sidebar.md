@@ -9,14 +9,13 @@
 
 ## Dev set up
 
-- SD card . 
-- USB stick . 
-- First run . 
-- Example dev flow . 
+- SD card 
+- USB stick 
+- First run 
+- Example dev flow 
 
 ## Production set up
 
-- SD card . 
-- USB stick . 
-- First run . 
-
+- SD card 
+- USB stick 
+- First run 
