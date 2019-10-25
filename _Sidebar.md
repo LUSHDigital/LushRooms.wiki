@@ -7,6 +7,10 @@
 
 ## Contributing
 
+## Building the physical box
+
+- [Building](https://github.com/LUSHDigital/LushRooms/wiki/Building) 
+
 ## Dev set up
 
 - SD card 
@@ -19,3 +23,6 @@
 - SD card 
 - USB stick 
 - First run 
+
+## Software Docs
+- tbc
