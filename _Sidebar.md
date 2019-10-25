@@ -12,7 +12,7 @@
 - SD card 
 - USB stick 
 - First run 
-- Example dev flow 
+- [Example dev flow](https://github.com/LUSHDigital/LushRooms/wiki/sshfs-dev)
 
 ## Production set up
 
