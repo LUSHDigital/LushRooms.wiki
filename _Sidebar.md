@@ -7,6 +7,12 @@
 
 ## Contributing
 
+### CI/CD
+
+- Github
+- Dockerhub
+- The importance of physical testing
+
 ## Building the physical box
 
 - [Building](https://github.com/LUSHDigital/LushRooms/wiki/Building) 
@@ -40,3 +46,13 @@
 
 ## Software Docs
 - tbc
+
+## Authoring
+
+### Creating light
+
+### Creating sound
+
+### Creating movement
+
+### Creating _______
