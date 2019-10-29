@@ -38,7 +38,7 @@
 
 ### Box
 
-- SD card 
+- [SD card prep](https://github.com/LUSHDigital/LushRooms/wiki/sd-card-prep-prod)
 - USB stick 
 - First run 
 
@@ -50,6 +50,8 @@
 ## Authoring
 
 ### Creating light
+
+ - [lrpi_record](https://github.com/LUSHDigital/lrpi_record)
 
 ### Creating sound
 
