@@ -27,7 +27,7 @@ You can happily edit the code via `ssh` in some command line editor like nano / 
 Back on your development laptop/workstation, mount the `lrpi_player` repo on the 'Pi to a folder on your local machine:
 
 ```
-sudo sshfs -o allow_other,defer_permissions,IdentityFile=$PATH_TO_SSH_KEYlush@$LRPI_IP:/home/lush/lrpi_player ./mnt
+sudo sshfs -o allow_other,defer_permissions,IdentityFile=$PATH_TO_SSH_KEY lush@$LRPI_IP:/home/lush/lrpi_player ./mnt
 ```
 
 This will mount the `lrpi_player` directory on the 'Pi to a directory called `./mnt` on your development machine. You can now edit, save and push the code on the Pi's filesystem using the tools you're used it. Yet another reason to put off learning Vi.
